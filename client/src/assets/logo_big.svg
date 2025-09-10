@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1365" height="600" viewBox="0 0 1365 600" fill="none">
+  <g transform="translate(682.5, 300.0)">
+    <path d="M -90.0,-240.0 H 90.0 A 90,90 0 0 1 180.0,-150.0 V -30.0 A 90,90 0 0 1 90.0,60.0 H -90.0 A 90,90 0 0 1 -180.0,-30.0 V -150.0 A 90,90 0 0 1 -90.0,-240.0 Z" fill="#7C5CFF"/>
+    <path d="M -40.0,60.0 Q 0,70.5 40.0,60.0 Q 0,130.0 -40.0,60.0 Z" fill="#7C5CFF"/>
+    <circle cx="-70" cy="-102.0" r="18" fill="#FFFFFF"/>
+    <circle cx="0" cy="-102.0" r="18" fill="#FFFFFF"/>
+    <circle cx="70" cy="-102.0" r="18" fill="#FFFFFF"/>
+    <text x="0" y="240.0" text-anchor="middle" font-family="Inter, Poppins, Avenir, Arial, Helvetica, sans-serif" font-weight="700" font-size="170" fill="#FFFFFF">Chattr</text>
+  </g>
+</svg>
